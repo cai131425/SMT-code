@@ -1,0 +1,8 @@
+T1	Engineer 16 21	材料工程师
+T2	Error 30 36	带磁性的元件
+T3	Problem 39 48	干扰贴片机吸附系统
+T4	Problem 49 58	导致元件偏移或错位
+T5	Problem 61 72	影响贴片精度和产品质量
+T6	Solution 83 92	优化了元件筛选标准
+T7	Solution 93 108	严格筛选出低磁性或无磁性的材料
+T8	Solution 125 137	在料架槽内增加了磁屏蔽层

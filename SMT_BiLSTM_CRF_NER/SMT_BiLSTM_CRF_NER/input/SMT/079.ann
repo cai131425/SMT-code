@@ -1,0 +1,5 @@
+T1	Engineer 0 5	设备工程师
+T2	Error 8 24	MPA3 chuck（夹具）异常
+T3	Problem 27 40	元件吸取不稳，影响贴装质量
+T4	Solution 45 67	定期维护MPA3 chuck，并更换老化部件
+T5	Solution 72 85	优化设备校准，提高夹具精度

@@ -1,0 +1,6 @@
+T1	Engineer 0 5	工艺工程师
+T2	Error 15 25	轨道可能擦掉部分锡膏
+T3	Problem 28 33	焊点不完整
+T4	Solution 38 58	优化PCB运输方向，减少轨道对锡膏的影响
+T5	Solution 63 70	对轨道进行修磨
+T6	Solution 72 87	调整运输高度，确保锡膏完整保留

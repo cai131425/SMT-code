@@ -1,0 +1,7 @@
+T1	Engineer 16 21	工艺工程师
+T2	Error 30 39	MARK点识别错误
+T3	Problem 42 50	贴片机的对位偏差
+T4	Problem 53 59	引发焊接缺陷
+T5	Solution 70 82	对视觉识别算法进行了优化
+T6	Solution 99 112	重新校正了MARK点的数据
+T7	Solution 133 140	调整了光照强度

@@ -1,0 +1,8 @@
+T1	Engineer 14 19	材料工程师
+T2	Error 30 42	未充分回温的锡膏粘度不均
+T3	Problem 45 50	印刷不稳定
+T4	Problem 53 60	影响了焊接质量
+T5	Problem 61 73	出现了不良品率上升的情况
+T6	Solution 119 128	进行充分搅拌4分钟
+T7	Solution 101 117	使用的锡膏在使用前回温4小时以上
+T8	Solution 148 161	对锡膏的存储条件进行了优化

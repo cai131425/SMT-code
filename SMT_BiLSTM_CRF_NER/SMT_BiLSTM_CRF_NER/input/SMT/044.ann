@@ -1,0 +1,6 @@
+T1	Engineer 0 5	工艺工程师
+T2	Error 8 14	锡膏印刷偏移
+T3	Problem 17 28	焊点错位，影响焊接质量
+T4	Solution 33 42	优化印刷机对位系统
+T5	Solution 44 64	使用高精度MARK点识别技术进行实时校准
+T6	Solution 69 84	调整钢网固定方式，减少印刷误差

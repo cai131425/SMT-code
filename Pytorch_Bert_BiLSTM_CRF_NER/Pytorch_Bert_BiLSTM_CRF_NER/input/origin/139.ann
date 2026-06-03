@@ -1,0 +1,9 @@
+T1	Engineer 14 19	工艺工程师
+T2	Error 22 29	贴装角度的错误
+T3	Problem 32 42	元件焊接对齐度不准确
+T4	Problem 45 53	影响焊点的均匀性
+T5	Problem 56 65	导致焊接质量不达标
+T6	Solution 78 85	优化了程序参数
+T7	Solution 87 106	通过视觉检测系统对贴装角度进行实时校正
+T8	Solution 144 157	在生产前增加了程序模拟验证
+T9	Engineer 176 181	工艺工程师

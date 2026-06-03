@@ -1,0 +1,10 @@
+T1	Engineer 0 6	工艺工程师A
+T2	Engineer 31 37	品质工程师B
+T3	Engineer 71 77	工艺工程师A
+T4	Engineer 96 102	品质工程师B
+T5	Engineer 156 162	工艺工程师A
+T6	Object 9 11	焊点
+T7	Error 45 51	铜箔间距过大
+T8	Solution 106 117	开钢网时将焊盘内切外延
+T9	Machine 121 128	CAD设计软件
+T10	Machine 139 145	钢网测试设备

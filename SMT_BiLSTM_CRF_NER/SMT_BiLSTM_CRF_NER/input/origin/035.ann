@@ -1,0 +1,9 @@
+T1	Engineer 17 22	工艺工程师
+T2	Error 31 40	封贴胶纸卷起的问题
+T3	Problem 41 49	影响锡膏印刷厚度
+T4	Problem 52 60	导致锡膏堆积不均
+T5	Problem 61 67	增加短路风险
+T6	Solution 78 92	选用了粘性更强的胶纸或锡铂纸
+T7	Solution 125 132	优化了封贴工艺
+T8	Solution 133 146	调整了封贴机的压合力和速度
+T9	Problem 168 182	锡膏在印刷过程中发生异常堆积

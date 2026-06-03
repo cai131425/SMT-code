@@ -1,0 +1,10 @@
+T1	Engineer 0 6	设备工程师A
+T2	Engineer 33 40	自动化工程师B
+T3	Engineer 90 96	设备工程师A
+T4	Engineer 106 113	自动化工程师B
+T5	Engineer 156 162	设备工程师A
+T6	Object 9 14	QFP元件
+T7	Object 15 17	焊点
+T8	Error 48 63	QFP吸嘴晃动贴装偏移造成短路
+T9	Solution 117 124	更换QFP吸嘴
+T10	Machine 128 134	吸嘴检测工具

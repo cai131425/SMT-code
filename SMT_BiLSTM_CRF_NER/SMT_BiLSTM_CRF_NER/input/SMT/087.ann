@@ -1,0 +1,5 @@
+T1	Engineer 0 5	设备工程师
+T2	Error 8 14	贴装高度过高
+T3	Problem 17 34	元件与锡膏接触不充分，影响焊接效果
+T4	Solution 39 55	优化贴装高度参数，并进行自动校准
+T5	Solution 60 68	定期检查吸嘴状态

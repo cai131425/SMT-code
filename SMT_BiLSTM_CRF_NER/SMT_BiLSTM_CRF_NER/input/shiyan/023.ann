@@ -1,0 +1,8 @@
+T1	Engineer 16 21	工艺工程师
+T2	Error 30 49	长时间暴露在空气中的锡膏会因活性剂挥发
+T3	Problem 50 56	降低焊接性能
+T4	Problem 57 65	进而影响焊点质量
+T5	Solution 76 83	优化了生产流程
+T6	Error 111 122	锡膏暴露在空气中的时间
+T7	Solution 128 135	调整了生产节拍
+T8	Solution 136 144	减少了PCB堆积

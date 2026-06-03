@@ -1,0 +1,11 @@
+T1	Engineer 0 6	品质工程师A
+T2	Engineer 32 38	工艺工程师B
+T3	Engineer 78 84	品质工程师A
+T4	Engineer 101 107	工艺工程师B
+T5	Engineer 154 160	品质工程师A
+T6	Object 9 11	焊点
+T7	Error 47 58	PCB铜箔太脏或者氧化
+T8	Solution 111 120	用助焊剂清洗PCB
+T9	Machine 124 133	自动助焊剂喷涂设备
+T10	Object 143 145	焊盘
+T11	Object 66 68	铜箔

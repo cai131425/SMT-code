@@ -1,0 +1,10 @@
+T1	Engineer 14 19	设备工程师
+T2	Error 22 31	真空气管的漏气问题
+T3	Problem 34 39	吸附力不足
+T4	Problem 42 52	影响元件的贴装稳定性
+T5	Problem 57 63	导致贴装失败
+T6	Solution 79 85	更换老化气管
+T7	Solution 91 101	优化了气密性检测流程
+T8	Engineer 123 128	设备工程师
+T9	Solution 129 142	定期对气路系统进行全面检查
+T10	Engineer 163 168	设备工程师

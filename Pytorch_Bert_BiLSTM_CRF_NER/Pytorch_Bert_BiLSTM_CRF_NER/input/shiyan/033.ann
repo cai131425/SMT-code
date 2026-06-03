@@ -1,0 +1,9 @@
+T1	Engineer 17 22	设备工程师
+T2	Error 31 39	钢网或刮刀的变形
+T3	Problem 42 50	锡膏印刷厚度不均
+T4	Problem 51 59	进而影响焊接质量
+T5	Problem 60 67	并增加短路风险
+T6	Solution 78 90	定期对钢网和刮刀进行检查
+T7	Solution 92 102	及时更换已经变形的部
+T8	Solution 120 130	优化了刮刀压力的设定
+T9	Solution 131 138	调整了压力分布

@@ -1,0 +1,8 @@
+T1	Engineer 14 19	设备工程师
+T2	Error 22 29	驱动箱温度过高
+T3	Problem 34 41	设备稳定性下降
+T4	Problem 44 54	影响贴片机的运行精度
+T5	Problem 57 68	贴装异常或生产效率降低
+T6	Solution 81 96	对设备的散热系统进行了全面检查
+T7	Solution 133 146	对设备的通风环境进行了优化
+T8	Solution 159 170	定期清洁了设备的散热口

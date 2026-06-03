@@ -1,0 +1,13 @@
+T1	Engineer 0 6	工艺工程师A
+T2	Engineer 32 38	品质工程师B
+T3	Engineer 79 85	工艺工程师A
+T4	Engineer 96 102	品质工程师B
+T5	Engineer 141 147	工艺工程师A
+T7	Object 9 11	元件
+T6	Object 22 24	锡膏
+T8	Error 46 56	锡膏无法承受元件重量
+T9	Solution 106 114	选用粘性好的锡膏
+T10	Object 66 68	锡膏
+T11	Machine 118 125	锡膏粘性检测仪
+T12	Object 132 134	锡膏
+T13	Object 162 164	锡膏

@@ -1,0 +1,5 @@
+T1	Engineer 0 5	工艺工程师
+T2	Error 8 14	PCB板含水
+T3	Problem 17 37	焊接过程中锡膏受热产生气泡，影响焊点质量
+T4	Solution 46 70	增加PCB烘烤工序，确保PCB含水率达到标准范围
+T5	Solution 75 97	优化了PCB存储环境，控制湿度，减少吸湿风险

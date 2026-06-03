@@ -1,0 +1,13 @@
+T1	Engineer 0 5	设备工程师
+T2	Error 8 15	厚度检测器误测
+T3	Problem 18 29	贴片机贴装高度设置错误
+T4	Problem 32 38	影响焊接质量
+T5	Problem 41 50	引发短路或虚焊问题
+T6	Solution 64 82	使用高精度标准块对厚度检测器进行比对
+T7	Solution 84 97	更换老化或灵敏度下降的部件
+T8	Solution 109 118	引入更稳定的传感器
+T9	Solution 120 124	调整算法
+T10	Solution 144 153	加强贴片机数据监控
+T11	Solution 154 162	实时分析检测误差
+T12	Solution 55 63	制定定期校准计划
+T13	Solution 102 108	优化检测系统

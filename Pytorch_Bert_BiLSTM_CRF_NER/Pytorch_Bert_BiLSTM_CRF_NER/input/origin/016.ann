@@ -1,0 +1,7 @@
+T1	Engineer 17 22	设备工程师
+T2	Error 31 43	锡膏在印刷后未能完全脱膜
+T3	Problem 47 51	印刷缺陷
+T4	Problem 52 64	影响焊接质量和生产稳定性
+T5	Solution 75 87	优化了钢网的激光开孔工艺
+T6	Solution 99 117	调整了印刷机的脱膜速度和真空吸附参数
+T7	Solution 131 141	增加了钢网的清洗频率

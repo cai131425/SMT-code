@@ -1,0 +1,8 @@
+T1	Engineer 14 19	设备工程师
+T2	Error 22 35	钢网开孔过大或钢网厚度过厚
+T3	Problem 38 44	锡膏印刷过量
+T4	Problem 47 56	引发短路等焊接缺陷
+T5	Solution 81 91	按照标准重新制作钢网
+T6	Solution 121 129	优化了钢网的厚度
+T7	Solution 170 179	定期检查钢网的厚度
+T8	Engineer 214 219	设备工程师

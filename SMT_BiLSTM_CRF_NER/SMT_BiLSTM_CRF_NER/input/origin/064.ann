@@ -1,0 +1,8 @@
+T1	Engineer 0 5	设备工程师
+T2	Error 8 15	气阀密封圈磨损
+T3	Problem 16 22	导致气流泄漏
+T4	Problem 25 33	影响真空吸附效果
+T5	Problem 36 45	影响元件的准确贴装
+T6	Solution 56 62	定期维护气阀
+T7	Solution 64 74	及时更换磨损的密封圈
+T8	Solution 92 101	加强了气阀性能检测

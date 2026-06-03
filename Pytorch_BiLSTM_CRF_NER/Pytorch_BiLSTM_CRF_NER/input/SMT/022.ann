@@ -1,0 +1,12 @@
+T1	Engineer 0 6	品质工程师A
+T2	Engineer 31 37	工艺工程师B
+T3	Engineer 71 77	品质工程师A
+T4	Engineer 88 94	工艺工程师B
+T5	Engineer 137 143	品质工程师A
+T6	Error 45 49	元件氧化
+T7	Solution 98 105	更换OK之材料
+T8	Object 9 11	焊点
+T9	Object 62 64	锡膏
+T10	Object 21 23	元件
+T11	Object 57 59	元件
+T12	Machine 109 115	氧化检测工具

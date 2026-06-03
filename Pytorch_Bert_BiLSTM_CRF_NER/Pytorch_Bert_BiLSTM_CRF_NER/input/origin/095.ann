@@ -1,0 +1,8 @@
+T1	Engineer 14 19	工艺工程师
+T2	Error 28 36	贴片角度设定错误
+T3	Problem 40 50	元件与焊盘接触不均匀
+T4	Problem 55 64	焊点不稳定或不均匀
+T5	Problem 65 77	影响焊接质量和产品可靠性
+T6	Solution 88 97	优化了程序审核流程
+T7	Solution 134 146	引入了先进的视觉检测系统
+T8	Solution 149 157	实时校准贴装角度

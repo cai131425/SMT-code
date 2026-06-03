@@ -1,0 +1,7 @@
+T1	Engineer 0 5	设备工程师
+T2	Error 8 18	真空设定值过高或过低
+T3	Problem 21 28	元件吸附不稳定
+T4	Problem 31 37	影响贴装精度
+T5	Problem 40 46	导致贴装不良
+T6	Solution 51 60	重新调整了真空参数
+T7	Solution 95 112	定期检查真空泵和气路系统的工作状态

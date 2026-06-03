@@ -1,0 +1,10 @@
+T1	Engineer 0 5	质量工程师
+T2	Error 8 15	不合格的原材料
+T3	Problem 18 22	焊接不良
+T4	Problem 25 32	焊点虚焊或短路
+T5	Problem 35 42	影响产品可靠性
+T6	Solution 47 53	加强来料检测
+T7	Solution 101 113	与供应商建立质量反馈机制
+T8	Solution 114 125	定期沟通原材料检测数据
+T9	Solution 167 175	引入自动检测设备
+T10	Solution 176 187	对关键材料进行在线筛查

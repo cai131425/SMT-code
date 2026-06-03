@@ -1,0 +1,6 @@
+T1	Engineer 0 5	设备工程师
+T2	Error 8 14	料架中心偏移
+T3	Problem 17 37	贴片机吸取元件时位置不准确，影响贴装精度
+T4	Solution 46 61	使用高精度校准工具调整料架中心
+T5	Solution 63 74	优化供料轨道的固定方式
+T6	Solution 79 85	增加定期维护

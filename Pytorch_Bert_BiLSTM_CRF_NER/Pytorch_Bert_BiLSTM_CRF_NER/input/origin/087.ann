@@ -1,0 +1,12 @@
+T1	Engineer 15 20	设备工程师
+T2	Error 29 37	贴装高度设置过高
+T3	Problem 41 51	元件与锡膏接触不充分
+T4	Problem 54 60	影响焊点形成
+T5	Problem 63 73	虚焊、偏移等焊接缺陷
+T6	Problem 74 81	降低产品可靠性
+T7	Solution 86 104	对贴片机的贴装高度参数进行了优化调整
+T8	Solution 140 148	引入自动校准系统
+T9	Solution 149 160	对贴装高度进行精准调整
+T10	Solution 180 191	定期检查并维护吸嘴状态
+T11	Solution 192 196	清洁堵塞
+T12	Solution 197 201	检测磨损

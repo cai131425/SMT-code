@@ -1,0 +1,10 @@
+T1	Engineer 14 19	设备工程师
+T2	Error 22 28	料架顶针过长
+T3	Problem 31 43	元件在供给过程中发生异常
+T4	Problem 46 52	影响贴装精度
+T5	Problem 53 63	增加生产不良品的风险
+T6	Solution 74 84	重新调整了顶针的长度
+T7	Engineer 109 114	设备工程师
+T8	Solution 115 124	优化了供料轨道结构
+T9	Solution 160 174	定期对料架组件进行检查和维护
+T10	Engineer 218 223	设备工程师

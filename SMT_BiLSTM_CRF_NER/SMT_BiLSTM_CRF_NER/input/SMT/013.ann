@@ -1,0 +1,7 @@
+T1	Engineer 0 5	工艺工程师
+T2	Error 8 17	PCB铜箔上的穿孔
+T3	Problem 18 24	影响焊接质量
+T4	Problem 27 37	锡膏流失或焊点不稳定
+T5	Solution 42 50	调整钢网开孔设计
+T6	Solution 52 58	优化焊盘布局
+T7	Solution 73 82	优化PCB制造流程

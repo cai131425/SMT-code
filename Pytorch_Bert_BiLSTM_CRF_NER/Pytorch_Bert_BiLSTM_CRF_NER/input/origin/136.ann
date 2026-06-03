@@ -1,0 +1,9 @@
+T1	Engineer 14 19	设备工程师
+T2	Error 22 27	吸嘴头松动
+T3	Problem 28 36	影响元件吸附位置
+T4	Problem 39 43	贴装偏移
+T5	Problem 46 52	影响焊接质量
+T6	Solution 63 71	更换了松动的吸嘴
+T7	Solution 73 86	对吸嘴的固定结构进行了加固
+T8	Solution 102 113	优化了贴片机的校准程序
+T9	Engineer 148 153	设备工程师

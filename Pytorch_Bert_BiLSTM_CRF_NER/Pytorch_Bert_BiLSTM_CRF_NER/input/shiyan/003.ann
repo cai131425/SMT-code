@@ -1,0 +1,6 @@
+T1	Engineer 16 21	工艺工程师
+T2	Error 30 38	大铜箔会加速散热
+T3	Problem 41 47	焊点温度不足
+T4	Problem 50 59	出现冷焊或空焊现象
+T5	Solution 70 80	优化了回流焊温度曲线
+T6	Solution 116 133	在大铜箔区域增加了热隔离带或热过孔

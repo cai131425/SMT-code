@@ -1,0 +1,6 @@
+T1	Engineer 0 5	材料工程师
+T2	Error 8 16	部分锡膏粘性不足
+T3	Problem 19 30	重型元件在回流焊前移位
+T4	Solution 39 58	测试并选用了粘性更强、塌陷率更低的锡膏
+T5	Solution 63 78	优化印刷参数，确保锡膏涂布均匀
+T6	Problem 89 93	元件移位

@@ -1,0 +1,10 @@
+T1	Engineer 0 6	品质工程师A
+T2	Engineer 31 37	设备工程师B
+T3	Engineer 75 81	品质工程师A
+T4	Engineer 91 97	设备工程师B
+T5	Engineer 144 150	品质工程师A
+T6	Object 9 11	焊点
+T7	Error 45 51	炉温设置不当
+T8	Solution 101 108	调整回焊炉温度
+T9	Machine 112 119	炉温曲线测试仪
+T10	Object 64 66	焊点

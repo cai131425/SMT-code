@@ -1,0 +1,10 @@
+T1	Engineer 0 6	设备工程师A
+T2	Engineer 33 40	自动化工程师B
+T3	Engineer 74 80	设备工程师A
+T4	Engineer 94 101	自动化工程师B
+T5	Engineer 149 155	设备工程师A
+T6	Object 12 14	元件
+T7	Error 48 54	机器贴装偏移
+T8	Machine 106 109	贴装机
+T9	Solution 114 122	调整机器贴装偏移
+T10	Machine 127 133	视觉校准系统

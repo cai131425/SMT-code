@@ -1,0 +1,7 @@
+T1	Engineer 0 5	工艺工程师
+T2	Problem 19 25	焊点温度不足
+T3	Problem 28 35	出现冷焊或空焊
+T4	Solution 45 66	优化了回流焊温度曲线，确保焊接区域均匀升温
+T5	Solution 71 95	调整PCB设计，在大铜箔区域增加热隔离带或热过孔
+T6	Error 8 16	大铜箔会加速散热
+T7	Problem 132 136	不良焊点

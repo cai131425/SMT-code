@@ -1,0 +1,10 @@
+T1	Engineer 14 19	工艺工程师
+T2	Error 22 32	回焊过程中的温度过高
+T3	Problem 36 42	焊点过度熔化
+T4	Problem 47 53	引起元件损坏
+T5	Problem 56 65	影响产品的焊接质量
+T6	Solution 76 88	对回焊温度曲线进行了优化
+T7	Solution 114 123	引入了温度监测系统
+T8	Solution 124 142	实时检测焊接过程中各个阶段的温度变化
+T9	Engineer 160 165	工艺工程师
+T10	Solution 166 176	调整了预热和冷却时间

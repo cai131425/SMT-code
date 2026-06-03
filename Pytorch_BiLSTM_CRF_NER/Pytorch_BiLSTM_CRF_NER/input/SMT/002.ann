@@ -1,0 +1,14 @@
+T1	Engineer 0 7	印刷机操作员A
+T2	Engineer 30 36	品质工程师B
+T3	Engineer 74 81	印刷机操作员A
+T4	Engineer 100 106	品质工程师B
+T5	Engineer 156 163	印刷机操作员A
+T6	Error 41 47	钢网开孔不佳
+T7	Solution 110 117	开设精确的钢网
+T8	Object 19 21	锡膏
+T9	Machine 121 126	激光切割机
+T10	Object 130 132	钢网
+T11	Object 137 139	钢网
+T12	Object 171 173	钢网
+T13	Object 10 12	焊点
+T14	Object 64 66	锡膏

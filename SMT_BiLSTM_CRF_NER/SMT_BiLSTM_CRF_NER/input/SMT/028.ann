@@ -1,0 +1,6 @@
+T1	Engineer 0 5	设备工程师
+T2	Error 8 14	贴片高度过低
+T3	Problem 17 29	锡膏被挤压溢出，引发短路
+T4	Solution 34 42	优化贴装高度参数
+T5	Solution 44 52	增加自动检测系统
+T6	Solution 64 72	定期检查设备吸嘴

@@ -1,0 +1,6 @@
+T1	Engineer 0 5	设备工程师
+T2	Error 8 19	钢网厚度或开孔尺寸不当
+T3	Problem 22 28	锡膏印刷异常
+T4	Problem 29 38	引发短路或少锡问题
+T5	Solution 43 84	采用高精度激光切割技术优化钢网开孔尺寸，并严格控制厚度在0.12mm-0.15mm
+T6	Solution 89 97	增加钢网定期检测

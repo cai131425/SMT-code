@@ -1,0 +1,14 @@
+T1	Engineer 0 7	印刷机操作员A
+T2	Engineer 38 44	品质工程师B
+T3	Engineer 86 93	印刷机操作员A
+T4	Engineer 108 114	品质工程师B
+T5	Engineer 171 178	印刷机操作员A
+T6	Object 14 16	焊盘
+T7	Object 18 20	锡膏
+T8	Error 57 65	锡膏印刷脱膜不良
+T9	Object 70 72	钢网
+T10	Machine 74 77	印刷机
+T11	Solution 118 132	开精密的激光钢网，调整印刷机
+T12	Machine 136 142	激光开孔设备
+T13	Machine 152 155	印刷机
+T14	Object 194 196	钢网

@@ -1,0 +1,5 @@
+T1	Engineer 0 5	设备工程师
+T2	Error 8 18	回焊炉链条松动或抖动
+T3	Problem 19 33	影响PCB传输，导致贴装偏移
+T4	Solution 38 55	定期检查链条状态，并进行修复或更换
+T5	Solution 60 82	优化传输轨道，减少震动，提高PCB过炉稳定性

@@ -1,0 +1,9 @@
+T1	Engineer 0 5	设备工程师
+T2	Error 8 17	贴片高度过高或过低
+T3	Problem 18 27	影响锡膏的接触效果
+T4	Problem 28 36	导致焊点形成不良
+T5	Problem 37 47	影响焊接质量和可靠性
+T6	Solution 52 61	优化了贴装高度参数
+T7	Solution 78 94	避免过度挤压导致的锡膏溢出或短路
+T8	Solution 99 112	引入了视觉系统进行实时校准
+T9	Solution 137 149	制定了定期检查和维护计划

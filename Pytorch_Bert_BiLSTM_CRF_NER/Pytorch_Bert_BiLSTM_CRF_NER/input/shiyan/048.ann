@@ -1,0 +1,6 @@
+T1	Engineer 15 20	工艺工程师
+T2	Error 23 30	炉温过高或过低
+T3	Problem 32 38	影响焊接质量
+T4	Solution 54 65	优化了回焊炉的温度曲线
+T5	Solution 68 81	精确调整升温速率和降温速率
+T6	Solution 110 124	使用温度监测仪器进行实时监控

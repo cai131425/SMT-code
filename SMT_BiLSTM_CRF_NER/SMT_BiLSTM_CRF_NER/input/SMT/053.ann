@@ -1,0 +1,6 @@
+T1	Engineer 0 5	设备工程师
+T2	Error 8 15	钢网开孔不精确
+T3	Problem 18 31	锡膏印刷异常，影响焊接质量
+T4	Solution 36 52	使用激光切割工艺重新开设精密钢网
+T5	Solution 54 64	定期检测钢网磨损情况
+T6	Solution 69 88	优化清洗流程，确保钢网开孔长期保持清洁

@@ -1,0 +1,7 @@
+T1	Engineer 16 21	设备工程师
+T2	Error 30 37	归正系统的错误
+T3	Problem 41 49	元件贴装方向颠倒
+T4	Problem 52 65	影响电路功能和整体产品质量
+T5	Solution 78 91	检查了归正器的光学识别系统
+T6	Solution 109 114	修正了偏差
+T7	Solution 128 135	优化了归正参数

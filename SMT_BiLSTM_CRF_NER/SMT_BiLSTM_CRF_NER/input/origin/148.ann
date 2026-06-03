@@ -1,0 +1,8 @@
+T1	Engineer 14 19	设备工程师
+T2	Error 22 28	贴装高度过低
+T3	Problem 31 39	元件过度挤压锡膏
+T4	Problem 42 52	引发短路或虚焊等问题
+T5	Solution 62 71	优化了贴装高度参数
+T6	Solution 104 118	使用视觉检测系统进行实时校准
+T7	Engineer 141 146	设备工程师
+T8	Solution 147 155	定期检查吸嘴状态

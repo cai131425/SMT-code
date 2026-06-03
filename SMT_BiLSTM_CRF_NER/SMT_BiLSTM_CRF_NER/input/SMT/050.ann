@@ -1,0 +1,7 @@
+T1	Engineer 0 5	工艺工程师
+T2	Error 8 17	MARK点识别错误
+T3	Problem 20 29	贴片机贴装坐标偏移
+T4	Solution 34 42	优化视觉识别系统
+T5	Solution 44 59	使用对比度更高的MARK点标记
+T6	Solution 64 84	定期校准贴片机，提高MARK点识别准确率
+T7	Problem 87 91	贴装偏移

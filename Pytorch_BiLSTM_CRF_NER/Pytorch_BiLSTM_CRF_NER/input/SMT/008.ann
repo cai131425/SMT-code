@@ -1,0 +1,11 @@
+T1	Engineer 0 6	工艺工程师A
+T2	Engineer 36 42	品质工程师B
+T3	Engineer 83 89	工艺工程师A
+T4	Engineer 105 111	品质工程师B
+T5	Engineer 153 159	工艺工程师A
+T6	Object 9 11	焊点
+T7	Object 27 30	PCB
+T8	Error 55 63	PCB板含有水分
+T9	Solution 115 123	对PCB进行烘烤
+T10	Machine 127 131	工业烘箱
+T11	Object 132 135	PCB

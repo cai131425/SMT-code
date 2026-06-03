@@ -1,0 +1,8 @@
+T1	Engineer 0 5	工艺工程师
+T2	Error 8 17	回焊炉轨道上的异物
+T3	Problem 19 28	会刮掉已贴装的元件
+T4	Problem 29 35	导致焊接失败
+T5	Problem 38 47	影响产品的焊接质量
+T6	Solution 73 85	制定了定期清洁轨道的计划
+T7	Solution 122 139	对回焊炉内的空气流通系统进行了优化
+T8	Solution 163 173	加强了设备的点检工作

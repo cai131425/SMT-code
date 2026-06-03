@@ -1,0 +1,5 @@
+T1	Engineer 0 5	设备工程师
+T2	Error 8 12	夹板松动
+T3	Problem 15 35	PCB在贴片过程中发生偏移，影响焊接质量
+T4	Solution 40 64	重新调整XY Table轨道高度，并锁紧固定夹板
+T5	Solution 69 87	定期检查轨道状态，确保PCB传输稳定

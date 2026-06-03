@@ -1,0 +1,5 @@
+T1	Engineer 0 5	工艺工程师
+T2	Error 8 18	PCB焊盘上的贯穿孔
+T3	Problem 21 32	锡膏流失，影响焊接质量
+T4	Solution 37 56	在钢网设计时优化开孔方式，避免锡膏泄漏
+T5	Solution 61 74	调整焊接工艺，确保焊点完整

@@ -1,0 +1,10 @@
+T1	Engineer 14 19	工艺工程师
+T2	Error 22 29	修理员回锡过多
+T3	Problem 32 38	焊点高度异常
+T4	Problem 41 51	影响电气连接的稳定性
+T5	Problem 56 62	引发电气故障
+T6	Solution 73 84	制定了标准化的修理流程
+T7	Engineer 119 124	工艺工程师
+T8	Solution 124 131	加强了作业培训
+T9	Solution 166 173	优化了检测流程
+T10	Solution 174 183	增加了焊点检查环节

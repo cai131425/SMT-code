@@ -1,0 +1,12 @@
+T1	Engineer 0 6	工艺工程师A
+T2	Engineer 35 41	设备工程师B
+T3	Engineer 79 85	工艺工程师A
+T4	Engineer 103 109	设备工程师B
+T5	Engineer 156 162	工艺工程师A
+T6	Object 9 11	焊点
+T7	Error 47 57	回焊炉预热区升温太快
+T8	Solution 139 152	调整升温速度90-120秒
+T9	Machine 131 134	回焊炉
+T10	Machine 24 27	回焊炉
+T11	Object 68 70	锡膏
+T12	Machine 114 121	炉温曲线测试仪

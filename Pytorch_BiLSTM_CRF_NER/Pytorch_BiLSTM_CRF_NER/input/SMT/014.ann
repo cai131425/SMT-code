@@ -1,0 +1,12 @@
+T1	Engineer 0 6	设备工程师A
+T2	Engineer 31 38	自动化工程师B
+T3	Engineer 81 87	设备工程师A
+T4	Engineer 101 108	自动化工程师B
+T5	Engineer 158 164	设备工程师A
+T6	Object 12 14	焊点
+T7	Error 47 57	机器贴装高度设置不当
+T8	Object 68 70	焊点
+T9	Object 76 78	焊盘
+T10	Solution 112 122	重新设置机器贴装高度
+T11	Machine 126 129	贴装机
+T12	Machine 142 147	高度校准仪

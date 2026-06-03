@@ -1,0 +1,7 @@
+T1	Engineer 17 22	设备工程师
+T2	Error 31 40	贴片机吹气压力过大
+T3	Problem 43 48	锡膏被吹散
+T4	Problem 51 62	影响焊接质量和贴装精度
+T5	Solution 73 90	将吹气压力调整至0.2mm/cm²
+T6	Solution 92 99	优化了气流方向
+T7	Solution 120 129	定期检查气阀的状态

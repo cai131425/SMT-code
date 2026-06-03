@@ -1,0 +1,6 @@
+T1	Engineer 0 5	质量工程师
+T2	Error 8 14	元件方向错误
+T3	Problem 15 28	影响电路功能，导致产品报废
+T4	Solution 33 45	在上料前增加方向检查流程
+T5	Solution 47 59	使用自动识别系统进行校验
+T6	Solution 64 85	优化作业指导书，确保操作员严格按照标准作业

@@ -1,0 +1,12 @@
+T1	Engineer 0 5	设备工程师
+T2	Error 8 12	吸嘴磨损
+T3	Problem 15 21	贴片精度下降
+T4	Problem 24 37	引发元件贴装偏移或吸取失败
+T5	Problem 38 49	影响生产效率和焊接质量
+T6	Solution 54 62	制定定期检查计划
+T7	Solution 63 78	使用高倍显微镜检测吸嘴磨损情况
+T8	Solution 80 92	及时更换老化或损坏的吸嘴
+T9	Solution 97 105	优化吸嘴维护流程
+T10	Solution 106 120	采用超声波清洗技术去除残留物
+T11	Solution 144 152	调整贴片机吸取参
+T12	Solution 154 165	优化真空压力和释放节奏

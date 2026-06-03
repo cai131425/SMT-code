@@ -1,0 +1,14 @@
+T1	Engineer 0 7	印刷机操作员A
+T2	Engineer 32 38	工艺工程师B
+T3	Engineer 76 83	印刷机操作员A
+T4	Engineer 95 101	工艺工程师B
+T5	Engineer 151 158	印刷机操作员A
+T6	Object 10 12	焊点
+T7	Object 12 14	锡量
+T8	Error 46 54	锡膏印刷厚度不均
+T9	Machine 59 62	印刷机
+T10	Solution 105 110	调整印刷机
+T11	Machine 114 117	印刷机
+T12	Object 128 130	钢网
+T13	Machine 135 142	锡膏厚度检测仪
+T14	Object 172 174	锡膏

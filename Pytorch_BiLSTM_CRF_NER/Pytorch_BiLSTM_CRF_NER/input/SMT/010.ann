@@ -1,0 +1,13 @@
+T1	Engineer 0 7	印刷机操作员A
+T2	Engineer 32 38	品质工程师B
+T3	Engineer 76 83	印刷机操作员A
+T4	Engineer 98 104	品质工程师B
+T5	Engineer 148 155	印刷机操作员A
+T6	Object 10 12	焊盘
+T7	Object 14 16	锡膏
+T8	Machine 22 25	印刷机
+T9	Error 49 55	锡膏印刷偏移
+T10	Machine 60 63	印刷机
+T11	Machine 109 112	印刷机
+T12	Solution 117 122	调整印刷机
+T13	Machine 134 139	视觉检测仪

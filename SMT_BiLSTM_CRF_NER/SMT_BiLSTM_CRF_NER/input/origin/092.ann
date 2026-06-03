@@ -1,0 +1,7 @@
+T1	Engineer 15 20	设备工程师
+T2	Error 29 37	程序参数修改错误
+T3	Problem 41 54	贴装坐标偏移或贴片顺序错乱
+T4	Problem 57 68	影响贴片精度和生产效率
+T5	Solution 123 132	引入了自动比对工具
+T6	Solution 135 149	自动检测程序修改与设定的差异
+T7	Solution 90 99	实施了双重校验机制

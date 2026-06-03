@@ -1,0 +1,7 @@
+T1	Engineer 0 5	工艺工程师
+T2	Error 8 14	贴装速度过快
+T3	Problem 17 34	异形元件在贴装过程中出现倾斜或偏移
+T4	Problem 37 43	影响焊接质量
+T5	Solution 52 59	降低了贴装速度
+T6	Solution 61 71	优化了吸嘴的贴装角度
+T7	Solution 87 98	调整了贴片机的运动轨迹

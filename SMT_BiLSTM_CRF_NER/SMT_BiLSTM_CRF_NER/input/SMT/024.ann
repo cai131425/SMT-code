@@ -1,0 +1,6 @@
+T1	Engineer 0 5	设备工程师
+T2	Error 8 18	Q1、Q2轴皮带磨损
+T3	Problem 19 34	导致贴片角度偏移，影响焊接效果
+T4	Solution 39 55	定期检查皮带状态，并更换老化部件
+T5	Solution 60 68	优化设备维护计划
+T6	Solution 69 84	确保皮带张力稳定，提高贴装精度

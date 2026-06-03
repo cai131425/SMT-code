@@ -1,0 +1,7 @@
+T1	Engineer 0 5	工艺工程师
+T2	Error 8 23	回流焊过程中预热不足或升温过快
+T3	Problem 26 33	锡膏熔化不充分
+T4	Problem 36 42	影响焊点质量
+T5	Solution 53 64	优化了回流焊的温度曲线
+T6	Solution 104 113	引入了温度监测系统
+T7	Solution 114 127	实时监控炉内各个区域的温度

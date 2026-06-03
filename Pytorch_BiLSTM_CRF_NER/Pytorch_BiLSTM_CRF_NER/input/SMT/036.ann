@@ -1,0 +1,11 @@
+T1	Engineer 0 6	设备工程师A
+T2	Engineer 39 46	自动化工程师B
+T3	Engineer 87 93	设备工程师A
+T4	Engineer 106 113	自动化工程师B
+T5	Engineer 167 173	设备工程师A
+T6	Object 14 16	焊点
+T7	Error 54 65	回流焊震动过大或不水平
+T8	Solution 117 127	调整水平，修量回焊炉
+T9	Machine 131 134	水平仪
+T10	Machine 136 139	回焊炉
+T11	Machine 147 152	震动分析仪

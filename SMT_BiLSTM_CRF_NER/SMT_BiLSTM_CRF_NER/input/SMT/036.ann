@@ -1,0 +1,6 @@
+T1	Engineer 0 5	设备工程师
+T2	Error 8 19	回流焊震动或炉体不水平
+T3	Problem 22 34	元件移位，引发短路或虚焊
+T4	Solution 39 49	重新调整回焊炉的水平
+T5	Solution 51 61	优化运输轨道的稳定性
+T6	Solution 66 77	加强设备维护，减少震动

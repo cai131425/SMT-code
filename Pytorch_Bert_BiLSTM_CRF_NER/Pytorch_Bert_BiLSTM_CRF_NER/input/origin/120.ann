@@ -1,0 +1,8 @@
+T1	Engineer 16 21	设备工程师
+T2	Error 24 36	MPA3吸嘴定位锁的磨损
+T3	Problem 39 43	吸嘴晃动
+T4	Problem 46 52	影响贴装精度
+T5	Problem 55 61	影响焊接质量
+T6	Solution 75 88	定期检查并更换磨损的定位锁
+T7	Solution 102 111	优化了吸嘴固定方式
+T8	Solution 139 150	调整了吸嘴的真空吸附力

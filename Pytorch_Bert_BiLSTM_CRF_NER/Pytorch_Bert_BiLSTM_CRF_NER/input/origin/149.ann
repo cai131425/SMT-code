@@ -1,0 +1,9 @@
+T1	Engineer 14 19	材料工程师
+T2	Error 22 26	红胶过稀
+T3	Problem 29 36	元件固定力不足
+T4	Problem 37 44	影响贴片稳定性
+T5	Problem 47 53	影响焊接质量
+T6	Solution 65 74	调整了红胶的存储温
+T7	Solution 105 112	进行了冷冻处理
+T8	Engineer 131 136	材料工程师
+T9	Solution 137 145	优化了红胶的配方

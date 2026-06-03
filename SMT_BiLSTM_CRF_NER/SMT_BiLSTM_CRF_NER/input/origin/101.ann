@@ -1,0 +1,7 @@
+T1	Engineer 15 20	设备工程师
+T2	Error 29 45	Q、V轴马达皮带的磨损或轴承故障
+T3	Problem 49 57	贴片机运行不稳定
+T4	Problem 60 71	影响贴装精度和生产效率
+T5	Solution 82 93	定期检查马达皮带的张力
+T6	Solution 95 103	及时更换老化部件
+T7	Solution 125 134	优化了润滑维护计划

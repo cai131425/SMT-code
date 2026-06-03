@@ -1,0 +1,7 @@
+T1	Engineer 14 19	工艺工程师
+T2	Error 28 34	程序参数错误
+T3	Problem 38 49	贴装坐标偏移或焊接异常
+T4	Problem 52 63	影响产品质量和生产效率
+T5	Solution 74 82	严格审核程序设置
+T6	Solution 99 116	使用自动校准系统对程序参数进行优化
+T7	Solution 133 142	增加了程序验证流程

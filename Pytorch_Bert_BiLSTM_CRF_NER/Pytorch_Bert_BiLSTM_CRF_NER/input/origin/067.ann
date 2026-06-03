@@ -1,0 +1,10 @@
+T1	Engineer 0 5	设备工程师
+T2	Error 8 13	贴片机死机
+T3	Problem 17 25	部分生产步骤丢失
+T4	Problem 26 35	影响整体贴装完整性
+T5	Problem 38 49	造成生产延误和物料浪费
+T6	Solution 62 72	优化了程序的恢复机制
+T7	Solution 114 129	对设备的关键部分进行了全面检查
+T8	Solution 130 146	识别潜在的故障源并进行相应的优化
+T9	Solution 163 172	对问题板进行了标记
+T10	Solution 174 182	及时进行详细检查

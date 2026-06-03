@@ -1,0 +1,7 @@
+T1	Engineer 16 21	工艺工程师
+T2	Error 30 36	锡膏厚度不均
+T3	Problem 40 49	焊点强度不足或短路
+T4	Solution 62 78	优化了印刷机的刮刀压力与钢网间距
+T5	Solution 80 97	引入了自动检测系统实时监测锡膏厚度
+T6	Solution 118 128	调整了钢网的固定方式
+T7	Problem 200 207	短路和强度不足

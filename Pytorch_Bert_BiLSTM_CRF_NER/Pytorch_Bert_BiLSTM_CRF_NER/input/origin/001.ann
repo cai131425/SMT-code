@@ -1,0 +1,9 @@
+T1	Engineer 15 20	材料工程师
+T2	Error 29 35	锡膏活性较弱
+T3	Problem 38 45	焊接润湿性下降
+T4	Problem 48 54	影响焊点质量
+T5	Problem 57 64	出现空焊或冷焊
+T6	Solution 117 130	优化了锡膏的存储和使用规范
+T7	Solution 146 158	使用前严格进行回温和搅拌
+T8	Solution 89 109	选择了助焊剂成分更稳定、润湿性更强的类型
+T9	Problem 186 190	焊接缺陷

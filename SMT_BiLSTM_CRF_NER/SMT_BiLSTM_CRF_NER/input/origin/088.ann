@@ -1,0 +1,9 @@
+T1	Engineer 15 20	设备工程师
+T2	Error 29 42	若吹气不足或抛料盒毛刷损坏
+T3	Problem 47 53	元件粘附异常
+T4	Problem 54 64	造成飞料、偏移等问题
+T5	Problem 65 78	严重影响贴装精度和生产效率
+T6	Solution 91 104	检查并校准了设备的气压参数
+T7	Solution 132 145	及时更换了老化或损坏的毛刷
+T8	Solution 167 177	对贴片流程进行了优化
+T9	Solution 178 189	完善关键节点的控制逻辑

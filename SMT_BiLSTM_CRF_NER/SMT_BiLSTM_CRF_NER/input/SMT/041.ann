@@ -1,0 +1,6 @@
+T1	Engineer 0 5	设备工程师
+T2	Error 8 15	贴片机坐标误差
+T3	Problem 18 32	元件贴装偏移，影响焊接可靠性
+T4	Solution 41 49	优化贴装坐标参数
+T5	Solution 51 63	使用视觉系统进行实时校准
+T6	Solution 68 80	定期检查贴片机的机械部件

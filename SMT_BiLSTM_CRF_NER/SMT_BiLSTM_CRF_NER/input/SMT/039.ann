@@ -1,0 +1,6 @@
+T1	Engineer 0 5	工艺工程师
+T2	Error 8 16	铜箔两侧尺寸不均
+T3	Problem 19 33	锡膏拉力不平衡，影响焊接质量
+T4	Solution 38 54	优化钢网开孔设计，使焊盘尺寸均匀
+T5	Solution 59 75	调整刮刀压力，提高锡膏印刷一致性
+T6	Problem 78 82	焊接缺陷

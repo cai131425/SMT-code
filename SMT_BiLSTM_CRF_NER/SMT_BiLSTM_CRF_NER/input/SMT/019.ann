@@ -1,0 +1,6 @@
+T1	Engineer 0 5	质量工程师
+T2	Error 8 21	部分元件或PCB设计不合理
+T3	Problem 23 29	影响焊接质量
+T4	Solution 34 53	将问题反馈给IQC（来料质量控制）团队
+T5	Solution 55 64	联系供应商优化设计
+T6	Solution 69 77	加强来料检测标准

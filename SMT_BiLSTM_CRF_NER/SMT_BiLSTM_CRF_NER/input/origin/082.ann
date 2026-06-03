@@ -1,0 +1,10 @@
+T1	Engineer 15 20	工艺工程师
+T2	Error 29 37	PCB表面的异物
+T3	Problem 38 47	影响锡膏的附着效果
+T4	Problem 52 56	焊接缺陷
+T5	Problem 58 63	虚焊、连锡
+T6	Problem 67 73	影响产品质量
+T7	Solution 84 100	在锡膏印刷前增加了PCB清洁工序
+T8	Solution 101 125	使用无尘布配合专用清洁剂对PCB表面进行全面清理
+T9	Solution 141 152	优化了PCB的存储环境
+T10	Solution 153 163	控制仓储区域的温湿度

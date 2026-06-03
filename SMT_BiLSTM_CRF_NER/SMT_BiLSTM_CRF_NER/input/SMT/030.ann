@@ -1,0 +1,8 @@
+T1	Engineer 0 5	设备工程师
+T2	Error 8 15	贴片机坐标误差
+T3	Problem 18 29	元件偏移，造成焊点短路
+T4	Solution 34 40	优化贴装参数
+T5	Solution 42 50	引入视觉校正系统
+T6	Solution 62 68	加强设备维护
+T7	Solution 51 57	提高贴片精度
+T8	Problem 81 85	短路问题

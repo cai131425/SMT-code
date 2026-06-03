@@ -1,0 +1,5 @@
+T1	Engineer 0 5	工艺工程师
+T2	Error 8 18	PCB表面残留污染物
+T3	Problem 19 34	影响焊接润湿性，导致虚焊或短路
+T4	Solution 40 68	生产前增加PCB清洗工序，并使用离子污染测试确保表面洁净
+T5	Solution 73 84	优化存储环境，减少污染

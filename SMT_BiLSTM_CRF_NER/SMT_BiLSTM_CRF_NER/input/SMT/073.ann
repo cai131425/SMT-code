@@ -1,0 +1,5 @@
+T1	Engineer 0 5	工艺工程师
+T2	Error 8 14	PCB吸湿后
+T3	Problem 15 34	在回流焊时可能会因水汽挥发导致焊点开裂
+T4	Solution 39 61	在生产前增加PCB烘烤工序，确保水分完全蒸发
+T5	Solution 66 87	优化PCB存储环境，控制湿度，减少吸湿风险

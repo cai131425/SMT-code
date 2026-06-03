@@ -1,0 +1,11 @@
+T1	Engineer 0 5	设备工程师
+T2	Error 8 12	吸嘴堵塞
+T3	Problem 13 22	影响元件的正常吸附
+T4	Problem 25 32	贴装偏移或掉片
+T5	Problem 33 39	影响焊接质量
+T6	Solution 44 53	制定了定期清洁计划
+T7	Solution 54 70	采用超声波清洗和高压气流吹扫方式
+T8	Solution 86 97	建立了吸嘴损耗检测机制
+T9	Solution 98 112	及时更换磨损或堵塞严重的吸嘴
+T10	Solution 127 139	优化了真空系统的维护流程
+T11	Solution 140 148	增加滤网清理频率

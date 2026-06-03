@@ -1,0 +1,11 @@
+T1	Engineer 16 21	设备工程师
+T2	Error 30 40	MK规正器运作不顺畅
+T3	Problem 41 50	影响元件的校正精度
+T4	Problem 55 59	贴装偏移
+T5	Problem 60 72	影响产品一致性与焊接质量
+T6	Solution 83 96	建立了规正器的定期维护机制
+T7	Solution 97 110	定期拆卸清洁规正器内部结构
+T8	Solution 112 118	进行润滑处理
+T9	Solution 131 141	对易磨损部件进行更换
+T10	Solution 161 172	优化了规正器的调整参数
+T11	Problem 210 214	贴装偏移

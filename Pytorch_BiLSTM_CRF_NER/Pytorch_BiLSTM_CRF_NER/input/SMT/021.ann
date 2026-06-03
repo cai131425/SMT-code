@@ -1,0 +1,11 @@
+T1	Engineer 0 7	印刷机操作员A
+T2	Engineer 30 36	工艺工程师B
+T3	Engineer 71 78	印刷机操作员A
+T4	Engineer 89 95	工艺工程师B
+T5	Engineer 150 157	印刷机操作员A
+T6	Object 10 12	焊点
+T7	Object 13 15	锡膏
+T8	Error 44 55	机器吹气过大将锡膏吹跑
+T9	Solution 99 116	将贴片吹气调整为0.2mm/cm²
+T10	Machine 133 138	气压检测仪
+T11	Object 64 66	锡膏

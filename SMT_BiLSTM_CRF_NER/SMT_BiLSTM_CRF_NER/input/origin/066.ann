@@ -1,0 +1,9 @@
+T1	Engineer 0 5	设备工程师
+T2	Error 8 18	贴片机头部运动不顺畅
+T3	Problem 21 29	元件贴装精度下降
+T4	Problem 32 40	影响整体贴片质量
+T5	Solution 68 77	定期拆卸贴片机头部
+T6	Solution 86 100	对所有机械部件进行清洁和润滑
+T7	Solution 129 142	设立了定期检查和维护的流程
+T8	Solution 118 128	优化了设备的保养计划
+T9	Solution 165 182	对头部的运动轨迹和控制系统进行调试

@@ -1,0 +1,8 @@
+T1	Engineer 16 21	设备工程师
+T2	Error 30 39	贴装高度过高或过低
+T3	Problem 41 51	影响锡膏与焊盘的接触
+T4	Problem 52 58	导致焊接不良
+T5	Problem 59 67	进而影响产品质量
+T6	Solution 78 91	优化了贴片机的贴装高度参数
+T7	Solution 93 103	结合测试数据进行微调
+T8	Solution 122 138	制定了定期检查吸嘴状态的维护计划

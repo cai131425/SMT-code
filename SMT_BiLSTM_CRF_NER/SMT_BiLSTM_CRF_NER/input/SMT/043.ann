@@ -1,0 +1,6 @@
+T1	Engineer 0 5	工艺工程师
+T2	Error 8 14	炉内温度不均
+T3	Problem 17 33	部分焊点未完全熔化，影响焊接质量
+T4	Solution 38 47	优化回流焊温度曲线
+T5	Solution 49 67	使用温度测试仪监测不同区域的温度分布
+T6	Solution 72 82	调整风速与加热区设置

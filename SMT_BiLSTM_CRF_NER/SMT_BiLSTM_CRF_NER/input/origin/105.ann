@@ -1,0 +1,6 @@
+T1	Engineer 16 21	质量工程师
+T2	Error 30 39	部分元件因颜色反白
+T3	Problem 43 49	视觉识别错误
+T4	Problem 52 64	影响贴片准确性和产品质量
+T5	Solution 75 90	在生产前增加了元件颜色检测环节
+T6	Solution 123 134	优化了贴片机的识别算法

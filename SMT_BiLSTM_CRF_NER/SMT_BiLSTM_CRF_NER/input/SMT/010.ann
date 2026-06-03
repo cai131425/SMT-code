@@ -1,0 +1,6 @@
+T1	Engineer 0 5	工艺工程师
+T2	Error 8 14	锡膏印刷偏移
+T3	Problem 17 30	焊盘覆盖不均，影响焊接效果
+T4	Solution 39 48	优化印刷机对位系统
+T5	Solution 50 65	引入更精确的MARK点校准方式
+T6	Solution 70 78	调整钢网固定方式

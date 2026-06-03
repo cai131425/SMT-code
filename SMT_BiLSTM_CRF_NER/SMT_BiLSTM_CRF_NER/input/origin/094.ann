@@ -1,0 +1,10 @@
+T1	Engineer 16 21	设备工程师
+T2	Error 30 36	贴片机的异常
+T3	Problem 40 51	元件未能正确吸附或贴装
+T4	Problem 52 58	影响焊接质量
+T5	Problem 59 69	进而降低产品的可靠性
+T6	Solution 82 91	检查了吸嘴的真空度
+T7	Solution 102 117	对贴装高度及吹气参数进行了调整
+T8	Solution 145 156	修复了设备中出现的故障
+T9	Solution 171 183	加强了设备的日常维护工作
+T10	Solution 184 203	定期检查并清理吸嘴、传输系统及相关部件

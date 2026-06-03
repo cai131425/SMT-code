@@ -1,0 +1,11 @@
+T1	Engineer 0 6	品质工程师A
+T2	Engineer 34 40	工艺工程师B
+T3	Engineer 82 88	品质工程师A
+T4	Engineer 100 106	工艺工程师B
+T5	Engineer 159 165	品质工程师A
+T6	Object 12 14	元件
+T7	Object 25 27	锡膏
+T8	Error 48 66	流拉过程中板边元件锡膏被擦掉造成空焊
+T9	Solution 110 126	将轨道磨掉，或将PCB转方向生产
+T10	Machine 131 137	轨道调校工具
+T11	Object 151 153	元件

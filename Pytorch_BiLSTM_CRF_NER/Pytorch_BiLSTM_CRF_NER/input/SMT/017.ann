@@ -1,0 +1,12 @@
+T1	Engineer 0 6	工艺工程师A
+T2	Engineer 29 35	品质工程师B
+T3	Engineer 78 84	工艺工程师A
+T4	Engineer 95 101	品质工程师B
+T5	Engineer 141 147	工艺工程师A
+T6	Object 9 11	焊点
+T7	Object 21 23	锡膏
+T8	Error 43 58	锡膏使用时间过长，活性剂挥发掉
+T9	Solution 105 117	用新锡膏与旧锡膏混合使用
+T10	Object 66 68	锡膏
+T11	Machine 122 127	锡膏搅拌机
+T12	Object 157 159	锡膏

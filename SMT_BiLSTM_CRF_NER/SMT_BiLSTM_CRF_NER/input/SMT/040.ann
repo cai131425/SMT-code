@@ -1,0 +1,5 @@
+T1	Engineer 0 5	工艺工程师
+T2	Error 8 17	回焊炉预热速率过快
+T3	Problem 20 33	锡膏受热不均，影响焊点形成
+T4	Solution 38 51	优化温度曲线，调整升温速率
+T5	Solution 63 71	引入温度监测设备

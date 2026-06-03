@@ -1,0 +1,7 @@
+T1	Engineer 14 19	设备工程师
+T2	Error 22 30	贴装高度设置过低
+T3	Problem 34 47	元件在贴装过程中被过度挤压
+T4	Problem 48 56	影响元件的可靠性
+T5	Solution 67 79	对贴装高度参数进行了优化
+T6	Solution 102 111	引入了视觉检测系统
+T7	Solution 149 159	调整了吸嘴的吸附力度

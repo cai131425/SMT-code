@@ -1,0 +1,8 @@
+T1	Engineer 14 19	质量工程师
+T2	Error 22 28	料槽尺寸过大
+T3	Problem 32 47	元件在供料过程中发生偏移或滞留
+T4	Problem 50 65	影响元件的供给稳定性和贴装精度
+T5	Solution 76 86	对料槽进行了重新设计
+T6	Solution 120 135	选择了与新设计相匹配的供料设备
+T7	Engineer 174 179	质量工程师
+T8	Solution 179 188	与供应商进行了沟通

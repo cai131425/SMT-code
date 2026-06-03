@@ -1,0 +1,8 @@
+T1	Engineer 0 5	设备工程师
+T2	Error 8 17	贴片机头部气管破裂
+T3	Problem 20 27	真空吸附力下降
+T4	Problem 30 39	影响元件的准确贴装
+T5	Solution 50 65	定期检查并更换老化或破损的气管
+T6	Solution 81 88	优化了维护计划
+T7	Solution 89 103	定期对气路系统进行检查和保养
+T8	Engineer 122 127	设备工程师

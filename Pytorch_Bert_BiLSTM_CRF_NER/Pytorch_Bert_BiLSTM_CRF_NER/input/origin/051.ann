@@ -1,0 +1,9 @@
+T1	Engineer 0 5	设备工程师
+T2	Error 8 12	料架不良
+T3	Problem 15 22	元件吸附不稳定
+T4	Problem 25 31	影响贴装精度
+T5	Problem 34 40	引发焊接缺陷
+T6	Solution 45 56	定期检查料架的机械结构
+T7	Solution 77 89	及时维修或更换损坏的料架
+T8	Solution 94 100	优化供料系统
+T9	Solution 154 162	引入自动检测机制

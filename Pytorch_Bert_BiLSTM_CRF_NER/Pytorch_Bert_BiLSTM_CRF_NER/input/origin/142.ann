@@ -1,0 +1,9 @@
+T1	Engineer 14 19	设备工程师
+T2	Error 22 28	钢网底部粘锡
+T3	Problem 32 39	锡膏印刷量不均
+T4	Problem 42 48	影响焊接质量
+T5	Engineer 88 93	设备工程师
+T6	Solution 93 103	增加了钢网清洗的频率
+T7	Solution 105 118	使用高温胶纸封住金手指区域
+T8	Solution 142 149	优化了刮刀压力
+T9	Solution 174 190	对钢网的设计和状态进行了定期检查

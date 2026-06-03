@@ -1,0 +1,5 @@
+T1	Engineer 0 5	工艺工程师
+T2	Error 8 15	PCB表面异物
+T3	Problem 16 29	影响锡膏附着，导致焊接缺陷
+T4	Solution 35 62	印刷前增加清洁工序，并使用无尘布和专用清洁剂清理PCB
+T5	Solution 67 80	优化存储环境，减少灰尘污染

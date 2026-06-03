@@ -1,0 +1,6 @@
+T1	Engineer 0 5	工艺工程师
+T2	Error 8 19	锡膏印刷后若长时间暴露
+T3	Problem 22 36	助焊剂挥发导致元件粘附力下降
+T4	Solution 41 69	优化生产节拍，确保印刷后的PCB在规定时间内进入贴片工序
+T5	Solution 74 90	调整锡膏配方，提高其保持粘性时间
+T6	Problem 93 97	焊接缺陷

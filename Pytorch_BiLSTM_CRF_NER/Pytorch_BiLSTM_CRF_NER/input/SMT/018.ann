@@ -1,0 +1,12 @@
+T1	Engineer 0 6	设备工程师A
+T2	Engineer 36 43	自动化工程师B
+T3	Engineer 88 94	设备工程师A
+T4	Engineer 110 117	自动化工程师B
+T5	Engineer 164 170	设备工程师A
+T6	Object 13 15	元件
+T7	Object 27 30	反光板
+T8	Error 52 65	机器反光板孔过大误识别造成
+T9	Solution 121 129	更换合适的反光板
+T10	Object 67 70	反光板
+T11	Machine 134 140	视觉调试设备
+T12	Object 149 152	反光板

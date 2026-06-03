@@ -1,0 +1,9 @@
+T1	Engineer 14 19	质量工程师
+T2	Error 29 39	料员未能正确放置物料
+T3	Problem 43 47	极性错误
+T4	Problem 50 61	影响产品的性能和可靠性
+T5	Solution 72 81	加强了上料员的培训
+T6	Solution 107 116	引入了条码扫描系统
+T7	Solution 117 130	能够自动识别元件的方向信息
+T8	Solution 132 138	进行实时比对
+T9	Solution 151 162	关键工位增加了复检环节

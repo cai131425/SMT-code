@@ -1,0 +1,7 @@
+T1	Engineer 17 22	质量工程师
+T2	Error 31 43	PCB铜箔表面氧化或污染
+T3	Problem 44 52	影响锡膏的润湿性
+T4	Problem 55 59	焊接不良
+T5	Solution 85 109	使用专用助焊剂或清洁剂有效去除了铜箔表面的氧化层
+T6	Solution 139 149	采取防潮、防尘的措施
+T7	Problem 192 198	焊接不良现象

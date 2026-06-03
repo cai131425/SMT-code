@@ -1,0 +1,8 @@
+T1	Engineer 0 5	设备工程师
+T2	Error 8 14	吹气压力过大
+T3	Problem 17 22	元件被吹飞
+T4	Problem 24 41	吹气不足则会导致元件与吸嘴粘附不良
+T5	Problem 42 48	影响贴装精度
+T6	Solution 53 60	优化了吹气压力
+T7	Solution 61 83	将其调整到0.1-0.2kgf/cm²范围内
+T8	Solution 115 124	定期检查气阀的状态

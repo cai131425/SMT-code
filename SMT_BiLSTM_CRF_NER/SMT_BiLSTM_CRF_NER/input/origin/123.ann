@@ -1,0 +1,9 @@
+T1	Engineer 15 20	工艺工程师
+T2	Error 23 27	脱膜不良
+T3	Problem 30 37	锡膏转移不完全
+T4	Problem 38 44	出现少锡现象
+T5	Problem 47 53	影响焊接质量
+T6	Solution 58 66	调整了刮刀的压力
+T7	Solution 89 103	优化了钢网与PCB之间的间距
+T8	Solution 117 127	增加了钢网清洁的频率
+T9	Solution 129 136	减少锡膏的残留

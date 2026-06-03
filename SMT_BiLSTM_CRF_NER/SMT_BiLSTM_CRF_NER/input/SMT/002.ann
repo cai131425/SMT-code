@@ -1,0 +1,9 @@
+T1	Engineer 0 5	设备工程师
+T2	Error 8 17	钢网开孔尺寸不精准
+T3	Problem 20 27	锡膏印刷不均匀
+T4	Problem 28 38	引发少锡、空焊或短路
+T5	Solution 49 68	采用高精度激光切割工艺优化钢网开孔尺寸
+T6	Solution 70 80	定期检测钢网磨损情况
+T7	Solution 85 93	增加钢网清洗频率
+T8	Engineer 109 114	工艺工程师
+T9	Solution 117 136	优化焊盘设计，提高钢网与PCB的匹配度

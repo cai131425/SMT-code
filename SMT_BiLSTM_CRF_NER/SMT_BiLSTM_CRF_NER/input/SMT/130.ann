@@ -1,0 +1,5 @@
+T1	Engineer 0 5	工艺工程师
+T2	Error 8 32	PCB在回焊炉出炉后可能因轨道或夹具问题发生碰撞
+T3	Problem 35 39	元件受损
+T4	Solution 44 58	优化输送系统，并调整轨道间距
+T5	Solution 63 88	加强操作培训，确保工人正确取放PCB，减少撞件问题

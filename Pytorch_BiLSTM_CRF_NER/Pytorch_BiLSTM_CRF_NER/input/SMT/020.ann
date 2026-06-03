@@ -1,0 +1,10 @@
+T1	Engineer 0 6	设备工程师A
+T2	Engineer 29 36	自动化工程师B
+T3	Engineer 63 69	设备工程师A
+T4	Engineer 84 91	自动化工程师B
+T5	Engineer 136 142	设备工程师A
+T6	Error 41 47	料架中心偏移
+T7	Solution 95 101	校正料架中心
+T8	Machine 105 110	精密调校仪
+T9	Object 111 113	料架
+T10	Object 155 157	料架

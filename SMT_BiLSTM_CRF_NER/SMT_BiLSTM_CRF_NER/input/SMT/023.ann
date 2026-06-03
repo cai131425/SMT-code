@@ -1,0 +1,6 @@
+T1	Engineer 0 5	工艺工程师
+T2	Error 8 27	长时间暴露在空气中的锡膏会因活性剂挥发
+T3	Problem 28 34	降低焊接性能
+T4	Solution 39 45	优化生产流程
+T5	Solution 46 66	确保印刷后的PCB在规定时间内进入回流焊
+T6	Solution 71 85	调整生产节拍，减少PCB堆积

@@ -1,0 +1,6 @@
+T1	Engineer 0 5	工艺工程师
+T2	Error 8 14	铜箔间距过大
+T3	Problem 17 30	锡膏覆盖不均，影响焊点质量
+T4	Solution 35 52	优化钢网开孔设计，使焊盘覆盖更均匀
+T5	Solution 57 69	调整锡膏粘度，提高润湿性
+T6	Problem 72 76	焊接缺陷

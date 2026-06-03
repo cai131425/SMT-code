@@ -1,0 +1,13 @@
+T1	Engineer 0 6	工艺工程师A
+T2	Engineer 32 38	品质工程师B
+T3	Engineer 84 90	工艺工程师A
+T4	Engineer 103 109	品质工程师B
+T5	Engineer 156 162	工艺工程师A
+T6	Object 9 11	焊点
+T7	Object 21 23	焊盘
+T8	Error 46 60	铜箔两边大小不一产生拉力不均
+T9	Object 69 71	焊盘
+T10	Object 74 76	焊点
+T11	Solution 113 126	开钢网时将焊盘两端开成一样
+T12	Machine 131 138	CAD设计软件
+T13	Object 142 144	焊盘

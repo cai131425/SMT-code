@@ -1,0 +1,8 @@
+T1	Engineer 0 5	工艺工程师
+T2	Error 8 12	锡膏过薄
+T3	Problem 15 19	焊点缺锡
+T4	Problem 22 31	引发空焊或接触不良
+T5	Solution 36 47	优化钢网与PCB的间距
+T6	Solution 48 55	并调整刮刀压力
+T7	Solution 71 80	使用更高粘度的锡膏
+T8	Problem 91 95	少锡空焊

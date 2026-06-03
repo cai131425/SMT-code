@@ -1,0 +1,10 @@
+T1	Engineer 0 6	设备工程师A
+T2	Engineer 32 38	品质工程师B
+T3	Engineer 87 93	设备工程师A
+T4	Engineer 107 113	品质工程师B
+T5	Engineer 167 173	设备工程师A
+T6	Object 9 11	元件
+T7	Error 46 64	MARK点误照造成元件打偏，导致空焊
+T8	Object 66 71	MARK点
+T9	Solution 117 134	重新校正MARK点或更换MARK点
+T10	Machine 138 146	视觉定位校准工具

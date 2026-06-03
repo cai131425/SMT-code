@@ -1,0 +1,11 @@
+T1	Engineer 0 6	工艺工程师A
+T2	Engineer 33 39	品质工程师B
+T3	Engineer 84 90	工艺工程师A
+T4	Engineer 108 114	品质工程师B
+T5	Engineer 172 178	工艺工程师A
+T6	Object 9 11	焊点
+T7	Error 47 60	铜箔间距过大或大铜贴小元件
+T8	Solution 118 144	将来板不良反馈于供应商或钢网将焊盘间距开为0.5mm
+T9	Machine 148 154	焊盘设计软件
+T10	Object 24 26	铜箔
+T11	Object 65 67	焊盘

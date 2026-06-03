@@ -1,0 +1,8 @@
+T1	Engineer 15 20	设备工程师
+T2	Error 29 35	料架压盖不良
+T3	Problem 39 45	元件供料异常
+T4	Problem 48 54	影响吸附精度
+T5	Problem 57 63	影响贴片质量
+T6	Solution 74 87	定期检查料架压盖的机械结构
+T7	Solution 100 111	及时更换损坏的压盖部件
+T8	Solution 117 127	优化了压盖的安装方式

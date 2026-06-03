@@ -1,0 +1,9 @@
+T1	Engineer 17 22	工艺工程师
+T2	Error 31 38	回流焊升温过快
+T3	Problem 41 49	锡膏熔化过度流动
+T4	Problem 52 59	增加短路的风险
+T5	Problem 60 72	影响焊接质量和电路稳定性
+T6	Solution 83 94	优化了回流焊的温度曲线
+T7	Solution 95 110	将升温速率调整至90-120秒
+T8	Solution 140 149	引入了温度监测系统
+T9	Solution 150 167	实时监控回流焊加热过程中的温度变化

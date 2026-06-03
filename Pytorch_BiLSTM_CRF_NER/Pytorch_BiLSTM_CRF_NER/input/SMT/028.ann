@@ -1,0 +1,11 @@
+T1	Engineer 0 6	设备工程师A
+T2	Engineer 33 40	自动化工程师B
+T3	Engineer 87 93	设备工程师A
+T4	Engineer 110 117	自动化工程师B
+T5	Engineer 177 183	设备工程师A
+T6	Object 9 11	元件
+T7	Object 14 16	焊点
+T8	Error 48 67	元件贴装高度设置过低将锡膏挤压导致短路
+T9	Object 78 80	锡膏
+T10	Solution 121 155	调整机器贴装高度，泛用机一般调整到元件与吸嘴接触到为宜（吸嘴下降时）
+T11	Machine 159 165	高度测量工具

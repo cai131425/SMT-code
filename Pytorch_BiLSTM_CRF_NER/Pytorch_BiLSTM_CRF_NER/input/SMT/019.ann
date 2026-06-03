@@ -1,0 +1,10 @@
+T1	Engineer 0 6	品质工程师A
+T2	Engineer 36 42	工艺工程师B
+T3	Engineer 84 90	品质工程师A
+T4	Engineer 103 109	工艺工程师B
+T5	Engineer 151 157	品质工程师A
+T6	Object 9 11	元件
+T7	Error 51 58	原材料设计不良
+T8	Solution 113 122	反馈IQC联络客户
+T9	Machine 126 132	元件测量工具
+T10	Object 60 62	元件

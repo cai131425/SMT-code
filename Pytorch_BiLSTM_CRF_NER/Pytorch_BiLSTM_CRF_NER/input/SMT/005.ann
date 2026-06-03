@@ -1,0 +1,11 @@
+T1	Engineer 0 6	品质工程师A
+T2	Engineer 33 39	工艺工程师B
+T3	Engineer 83 89	品质工程师A
+T4	Engineer 110 116	工艺工程师B
+T5	Engineer 167 173	品质工程师A
+T6	Object 9 11	焊点
+T7	Error 47 62	元件脚平整度不佳（翘脚、变形）
+T8	Object 73 75	焊点
+T9	Solution 120 132	将元件使用前作检视并修整
+T10	Machine 136 145	元件脚平整度检测仪
+T11	Machine 152 158	小型调校工具

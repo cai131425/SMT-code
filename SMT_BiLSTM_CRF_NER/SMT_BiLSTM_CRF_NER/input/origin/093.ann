@@ -1,0 +1,10 @@
+T1	Engineer 14 19	质量工程师
+T2	Error 28 32	错误上料
+T3	Problem 36 45	元件类型或极性错误
+T4	Problem 48 54	影响电路功能
+T5	Problem 59 63	整板报废
+T6	Solution 74 88	在上料前加强了对站位表的核对
+T7	Solution 106 115	增加了双重检查流程
+T8	Solution 141 152	引入了智能物料管理系统
+T9	Solution 158 172	实时追踪和监控元件库存及位置
+T10	Solution 173 189	自动校对物料与生产计划的匹配情况

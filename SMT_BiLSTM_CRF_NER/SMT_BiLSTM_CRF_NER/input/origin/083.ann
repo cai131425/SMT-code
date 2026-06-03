@@ -1,0 +1,9 @@
+T1	Engineer 15 20	工艺工程师
+T2	Error 29 34	点胶量过多
+T3	Problem 37 50	元件在贴装时出现不稳定现象
+T4	Problem 53 59	影响焊接质量
+T5	Problem 60 70	造成虚焊、偏移等缺陷
+T6	Solution 81 94	对点胶机参数进行了全面优化
+T7	Solution 95 105	精确控制每一处的胶量
+T8	Solution 120 128	引入视觉检测系统
+T9	Solution 129 140	对点胶状态进行实时监测

@@ -1,0 +1,11 @@
+T1	Engineer 0 6	工艺工程师A
+T2	Engineer 30 36	品质工程师B
+T3	Engineer 83 89	工艺工程师A
+T4	Engineer 100 106	品质工程师B
+T5	Engineer 154 160	工艺工程师A
+T6	Object 20 22	锡膏
+T7	Error 44 65	钢网与PCB板间距过大导致锡膏印刷过厚短路
+T8	Solution 110 129	调整钢网与PCB间距0.2mm-1mm
+T9	Object 74 76	锡膏
+T10	Machine 133 138	间距测量仪
+T11	Object 147 149	钢网

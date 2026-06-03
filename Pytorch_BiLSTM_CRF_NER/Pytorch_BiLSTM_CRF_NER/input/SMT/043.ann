@@ -1,0 +1,12 @@
+T1	Engineer 157 163	品质工程师A
+T2	Engineer 101 107	设备工程师B
+T3	Engineer 0 6	品质工程师A
+T4	Engineer 33 39	设备工程师B
+T5	Engineer 82 88	品质工程师A
+T6	Object 9 11	焊点
+T7	Machine 21 24	回焊炉
+T8	Error 47 57	回焊炉内温度分布不均
+T9	Object 69 71	焊点
+T10	Solution 111 118	调整回焊炉温度
+T11	Machine 122 128	炉温测试设备
+T12	Machine 142 145	回焊炉

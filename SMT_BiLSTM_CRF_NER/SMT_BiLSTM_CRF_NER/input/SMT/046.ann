@@ -1,0 +1,6 @@
+T1	Engineer 0 5	设备工程师
+T2	Error 8 15	贴片机头部晃动
+T3	Problem 16 34	影响元件贴装精度，导致焊接偏移或短路
+T4	Solution 39 49	定期检查设备机械结构
+T5	Solution 51 57	更换磨损部件
+T6	Solution 62 78	调整头部运动参数，确保其运行平稳

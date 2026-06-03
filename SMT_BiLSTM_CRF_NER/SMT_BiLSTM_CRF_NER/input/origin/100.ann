@@ -1,0 +1,6 @@
+T1	Engineer 15 20	工艺工程师
+T2	Error 29 47	来料方向发生变化而程序未及时同步调整
+T3	Problem 52 56	贴片错误
+T4	Problem 59 70	影响电路功能和产品质量
+T5	Solution 81 92	在生产前加强了程序验证
+T6	Solution 117 126	引入了自动检测系统

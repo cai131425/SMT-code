@@ -1,0 +1,5 @@
+T1	Engineer 0 5	设备工程师
+T2	Error 8 23	轨道松动或支撑PIN高度不一致
+T3	Problem 26 38	PCB倾斜，影响贴装精度
+T4	Solution 43 59	加固轨道，并使用标准化支撑PIN
+T5	Solution 64 80	定期检查设备，确保PCB稳定传输

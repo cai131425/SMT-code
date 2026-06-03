@@ -1,0 +1,14 @@
+T1	Engineer 0 7	印刷机操作员A
+T2	Engineer 31 37	品质工程师B
+T3	Engineer 81 88	印刷机操作员A
+T4	Engineer 98 104	品质工程师B
+T5	Engineer 155 162	印刷机操作员A
+T6	Object 10 12	板子
+T7	Object 13 15	锡膏
+T8	Object 22 24	钢网
+T9	Error 48 54	钢网底部粘锡
+T10	Object 59 61	钢网
+T11	Object 65 67	锡膏
+T12	Solution 108 121	清洗钢网，加大钢网清洗频率
+T13	Machine 126 134	自动钢网清洗设备
+T14	Machine 145 147	气枪

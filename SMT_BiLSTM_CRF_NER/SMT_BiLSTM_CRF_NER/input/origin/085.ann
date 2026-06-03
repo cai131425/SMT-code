@@ -1,0 +1,11 @@
+T1	Engineer 15 20	工艺工程师
+T2	Error 30 37	锡膏中混入异物
+T3	Problem 39 47	严重影响焊接质量
+T4	Problem 50 60	导致虚焊、短路等缺陷
+T5	Problem 61 73	影响产品的可靠性与稳定性
+T6	Solution 85 100	在锡膏使用过程中增加了防护措施
+T7	Solution 101 121	如使用防尘罩、规范操作流程，防止异物掉落
+T8	Solution 126 141	定期对工作台及操作工具进行清洁
+T9	Solution 142 152	保持生产环境整洁无尘
+T10	Solution 158 167	优化了锡膏筛选流程
+T11	Solution 168 174	增加抽检频次

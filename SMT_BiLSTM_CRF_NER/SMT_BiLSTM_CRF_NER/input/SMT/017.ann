@@ -1,0 +1,6 @@
+T1	Engineer 0 5	材料工程师
+T2	Error 8 16	锡膏使用时间过长
+T3	Problem 19 32	活性剂挥发，影响焊接润湿性
+T4	Solution 41 64	优化锡膏存储管理，确保FIFO（先进先出）原则
+T5	Solution 66 84	在锡膏接近使用期限前与新锡膏混合使用
+T6	Solution 89 97	加强锡膏搅拌流程

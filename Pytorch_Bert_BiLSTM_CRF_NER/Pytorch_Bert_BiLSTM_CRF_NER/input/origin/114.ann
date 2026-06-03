@@ -1,0 +1,8 @@
+T1	Engineer 15 20	设备工程师
+T2	Error 29 42	吸嘴中心偏移或补偿参数错误
+T3	Problem 45 53	元件吸附位置不准
+T4	Problem 56 62	影响贴装精度
+T5	Solution 73 82	重新校准了吸嘴中心
+T6	Solution 102 113	优化了贴片机的补偿参数
+T7	Solution 134 146	定期检查了吸嘴的使用状态
+T8	Solution 147 158	及时清洁和更换损耗部件

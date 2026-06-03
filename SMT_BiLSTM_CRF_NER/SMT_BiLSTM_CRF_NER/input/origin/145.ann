@@ -1,0 +1,8 @@
+T1	Engineer 14 19	设备工程师
+T2	Error 22 33	点胶位置偏移或胶量过多
+T3	Problem 34 40	影响元件固定
+T4	Problem 43 47	焊接不良
+T5	Solution 60 71	优化了点胶机的坐标精度
+T6	Solution 103 113	调整了点胶机的出胶量
+T7	Engineer 155 160	设备工程师
+T8	Solution 160 171	定期对点胶系统进行校准

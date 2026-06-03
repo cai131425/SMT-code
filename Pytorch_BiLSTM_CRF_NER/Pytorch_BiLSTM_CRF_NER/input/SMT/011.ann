@@ -1,0 +1,12 @@
+T1	Engineer 0 6	设备工程师A
+T2	Engineer 31 38	自动化工程师B
+T3	Engineer 76 82	设备工程师A
+T4	Engineer 100 107	自动化工程师B
+T5	Engineer 156 162	设备工程师A
+T6	Object 11 13	元件
+T7	Error 44 58	机器夹板轨道松动造成贴装偏移
+T8	Solution 111 130	松掉X、Y Table轨道螺丝进行调整
+T9	Machine 134 140	轨道调校工具
+T10	Object 60 62	轨道
+T11	Object 173 175	轨道
+T12	Object 142 146	轨道螺丝

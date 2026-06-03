@@ -1,0 +1,10 @@
+T1	Engineer 16 21	工艺工程师
+T2	Error 30 36	环境湿度过高
+T3	Problem 39 43	锡膏吸湿
+T4	Problem 46 52	产生焊接缺陷
+T5	Problem 53 59	影响产品质量
+T6	Solution 70 82	在生产车间安装了除湿设备
+T7	Solution 84 97	对车间的湿度进行了严格控制
+T8	Solution 98 116	确保湿度始终保持在30%-60%之间
+T9	Solution 122 135	对锡膏的存储方式进行了优化
+T10	Solution 136 150	确保开封后的锡膏能够尽快使用

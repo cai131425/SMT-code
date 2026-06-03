@@ -1,0 +1,10 @@
+T1	Engineer 17 22	工艺工程师
+T2	Error 31 44	钢网与PCB之间的间距过大
+T3	Problem 47 53	锡膏堆积过厚
+T4	Problem 54 62	进而引发短路问题
+T5	Problem 63 75	影响焊接质量和电路稳定性
+T6	Solution 86 96	优化了钢网的固定方式
+T7	Problem 129 133	锡膏堆积
+T8	Solution 141 148	调整了刮刀压力
+T9	Solution 99 124	钢网与PCB的间距精确控制在0.2mm-1mm之间
+T10	Error 160 164	过量堆积

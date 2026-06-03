@@ -1,0 +1,10 @@
+T1	Engineer 15 20	材料工程师
+T2	Error 29 37	锡粉颗粒大小不均
+T3	Problem 38 44	影响焊点强度
+T4	Problem 47 52	虚焊或短路
+T5	Problem 55 66	影响产品的可靠性和质量
+T6	Solution 105 116	严格控制锡膏的搅拌时间
+T7	Solution 78 86	择了高品质的锡膏
+T8	Solution 119 124	回温4小时
+T9	Solution 126 131	搅拌4分钟
+T10	Solution 167 176	优化了锡膏筛选标准

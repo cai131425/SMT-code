@@ -1,0 +1,12 @@
+T1	Engineer 0 7	印刷机操作员A
+T2	Engineer 39 45	设备工程师B
+T3	Engineer 85 92	印刷机操作员A
+T4	Engineer 109 115	设备工程师B
+T5	Engineer 162 169	印刷机操作员A
+T6	Object 12 14	锡膏
+T7	Object 28 30	锡膏
+T8	Error 53 59	刮刀压力太大
+T9	Solution 120 123	印刷机
+T10	Solution 128 134	调整刮刀压力
+T11	Machine 139 146	锡膏厚度检测仪
+T12	Object 153 155	锡膏

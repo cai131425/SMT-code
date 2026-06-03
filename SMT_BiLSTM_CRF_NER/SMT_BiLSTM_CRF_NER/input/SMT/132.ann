@@ -1,0 +1,5 @@
+T1	Engineer 0 5	工艺工程师
+T2	Error 8 12	锡膏过厚
+T3	Problem 15 26	焊点膨胀，增加短路风险
+T4	Solution 31 50	优化钢网与PCB的间距，并调整刮刀压力
+T5	Solution 55 72	引入自动检测系统，确保锡膏厚度均匀

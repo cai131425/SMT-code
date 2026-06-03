@@ -1,0 +1,9 @@
+T1	Engineer 16 21	工艺工程师
+T2	Error 30 39	PCB铜箔上的穿孔
+T3	Problem 40 46	影响焊接质量
+T4	Problem 47 59	导致锡膏流失或焊点不稳定
+T5	Solution 70 80	调整了钢网的开孔设计
+T6	Solution 81 90	使锡膏分布更加均匀
+T7	Solution 93 100	优化了焊盘布局
+T8	Solution 117 128	优化了PCB的制造流程
+T9	Problem 145 149	铜箔穿孔

@@ -1,0 +1,5 @@
+T1	Engineer 0 5	工艺工程师
+T2	Error 8 12	脱膜不良
+T3	Problem 15 29	锡膏转移不完全，出现少锡现象
+T4	Solution 34 52	调整刮刀压力，并优化钢网与PCB间距
+T5	Solution 57 72	增加钢网清洁频率，减少锡膏残留

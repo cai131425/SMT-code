@@ -1,0 +1,6 @@
+T1	Engineer 0 5	工艺工程师
+T2	Engineer 8 16	MARK点误识别
+T3	Error 19 35	贴装坐标偏移，进而引发空焊或短路
+T4	Solution 45 56	调整视觉识别系统的参数
+T5	Solution 58 73	使用更高对比度的MARK点标记
+T6	Solution 78 97	引入智能算法，提高MARK点识别准确率

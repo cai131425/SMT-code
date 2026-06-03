@@ -1,0 +1,5 @@
+T1	Engineer 0 5	工艺工程师
+T2	Error 8 14	红胶印刷偏移
+T3	Problem 17 30	元件固定不良，影响贴片精度
+T4	Solution 35 59	优化印刷机对位系统，并调整钢网与PCB的对准方式
+T5	Solution 64 81	增加自动检测系统，确保红胶印刷精准

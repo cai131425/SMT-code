@@ -1,0 +1,12 @@
+T1	Engineer 0 5	设备工程师
+T2	Error 8 15	真空泵碳片磨损
+T3	Problem 18 23	吸附力下降
+T4	Problem 26 35	影响元件的贴装精度
+T5	Problem 38 48	出现掉片或偏移的问题
+T6	Solution 63 79	使用专用工具检测真空泵的运行状态
+T7	Solution 53 62	制定了定期检查计划
+T8	Solution 81 96	在碳片磨损达到临界值时及时更换
+T9	Solution 101 113	优化了真空系统的维护流程
+T10	Solution 114 122	增加滤网清洁频率
+T11	Solution 142 150	引入实时监测系统
+T12	Solution 151 161	检测真空压力波动情况

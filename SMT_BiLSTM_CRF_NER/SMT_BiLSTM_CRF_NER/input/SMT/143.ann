@@ -1,0 +1,5 @@
+T1	Engineer 0 5	工艺工程师
+T2	Error 8 20	输送带或板架上的锡膏残留
+T3	Problem 21 33	污染PCB，导致焊接缺陷
+T4	Solution 38 58	定期清洁输送带和板架，并引入自动清洁系统
+T5	Solution 63 79	优化PCB输送路径，减少锡膏污染

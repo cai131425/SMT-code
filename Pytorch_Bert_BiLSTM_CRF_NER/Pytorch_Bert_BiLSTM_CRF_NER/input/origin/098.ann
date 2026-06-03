@@ -1,0 +1,9 @@
+T1	Engineer 14 19	设备工程师
+T2	Error 28 38	FEEDER压盖异常
+T3	Problem 42 48	元件位置偏移
+T4	Problem 51 57	影响贴片精度
+T5	Problem 60 71	影响焊接质量和产品性能
+T6	Solution 82 97	定期对FEEDER压盖进行检查
+T7	Solution 100 107	更换损坏的部件
+T8	Solution 128 142	优化了FEEDER的固定方式
+T9	Solution 143 154	增强了供料系统的稳定性

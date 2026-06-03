@@ -1,0 +1,7 @@
+T1	Engineer 14 19	设备工程师
+T2	Error 22 35	驱动箱故障或信号线接触不良
+T3	Problem 38 45	贴片机运行异常
+T4	Problem 48 59	影响生产效率和贴装质量
+T5	Solution 73 85	定期检查驱动箱的工作状态
+T6	Solution 95 102	锁紧所有信号线
+T7	Solution 124 131	优化了电路布线

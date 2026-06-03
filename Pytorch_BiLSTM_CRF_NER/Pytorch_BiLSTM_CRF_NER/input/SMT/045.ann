@@ -1,0 +1,13 @@
+T1	Engineer 149 155	设备工程师A
+T2	Engineer 92 99	自动化工程师B
+T3	Engineer 0 6	设备工程师A
+T4	Engineer 28 35	自动化工程师B
+T5	Engineer 75 81	设备工程师A
+T6	Object 11 13	元件
+T7	Error 43 57	机器轨道夹板不紧导致贴装偏移
+T8	Solution 103 111	重新调整夹板轨道
+T9	Object 19 21	轨道
+T10	Object 59 61	轨道
+T11	Object 66 68	元件
+T12	Machine 115 121	轨道调节工具
+T13	Machine 130 137	精密定位检测仪

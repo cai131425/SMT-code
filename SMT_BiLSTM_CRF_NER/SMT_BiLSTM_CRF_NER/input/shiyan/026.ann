@@ -1,0 +1,9 @@
+T1	Engineer 16 21	设备工程师
+T2	Error 30 34	钢网堵塞
+T3	Problem 37 49	部分焊盘无法均匀覆盖锡膏
+T4	Problem 52 58	出现空焊现象
+T5	Problem 59 73	严重影响焊接质量和生产稳定性
+T6	Solution 84 94	增加了钢网清洗的频率
+T7	Solution 96 106	采用风枪彻底吹扫钢网
+T8	Solution 131 141	优化了锡膏刮刀的压力
+T9	Problem 156 167	出现过厚或过薄的印刷层

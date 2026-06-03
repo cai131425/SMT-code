@@ -1,0 +1,10 @@
+T1	Engineer 0 6	设备工程师A
+T2	Engineer 34 41	自动化工程师B
+T3	Engineer 74 80	设备工程师A
+T4	Engineer 94 101	自动化工程师B
+T5	Engineer 151 157	设备工程师A
+T6	Object 12 14	元件
+T7	Error 49 55	机器头部晃动
+T8	Solution 105 111	调整机器头部
+T9	Machine 133 140	贴装精度检测仪
+T10	Machine 115 121	头部紧固工具

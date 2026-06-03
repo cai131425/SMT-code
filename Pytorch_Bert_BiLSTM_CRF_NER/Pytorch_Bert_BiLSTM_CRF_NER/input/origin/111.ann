@@ -1,0 +1,7 @@
+T1	Engineer 15 20	设备工程师
+T2	Error 29 35	贴装坐标偏移
+T3	Problem 38 46	元件未能正确放置
+T4	Problem 49 55	影响焊接质量
+T5	Solution 66 79	优化了贴片机的视觉校准系统
+T6	Solution 115 128	定期检查了贴片机的坐标参数
+T7	Solution 157 168	调整了贴片机的对位精度

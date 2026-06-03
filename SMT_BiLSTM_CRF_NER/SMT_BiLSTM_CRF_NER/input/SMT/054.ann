@@ -1,0 +1,6 @@
+T1	Engineer 0 5	设备工程师
+T2	Error 8 12	吸嘴磨损
+T3	Problem 15 21	贴片精度下降
+T4	Problem 22 37	元件可能贴装偏移或未能正确吸取
+T5	Solution 42 59	定期检查吸嘴状态，并更换磨损的吸嘴
+T6	Solution 64 72	优化吸嘴维护计划

@@ -1,0 +1,12 @@
+T1	Engineer 0 7	印刷机操作员A
+T2	Engineer 34 40	品质工程师B
+T3	Engineer 82 89	印刷机操作员A
+T4	Engineer 102 108	品质工程师B
+T5	Engineer 162 169	印刷机操作员A
+T6	Object 12 14	焊点
+T7	Object 15 17	锡膏
+T8	Error 48 63	钢网或刮刀变形造成锡膏印刷过厚
+T9	Solution 112 119	更换钢网或刮刀
+T10	Machine 123 131	刮刀平整度检测仪
+T11	Machine 140 148	钢网厚度检测工具
+T12	Object 150 152	钢网

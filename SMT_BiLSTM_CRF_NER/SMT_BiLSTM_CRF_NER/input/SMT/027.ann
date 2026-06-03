@@ -1,0 +1,6 @@
+T1	Engineer 0 5	工艺工程师
+T2	Error 8 18	钢网与PCB间距过大
+T3	Problem 21 32	锡膏堆积过厚，引发短路
+T4	Solution 37 62	优化钢网固定方式，确保间距控制在0.2mm-1mm
+T5	Solution 67 73	调整刮刀压力
+T6	Problem 76 82	锡膏过量堆积

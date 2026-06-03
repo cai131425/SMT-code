@@ -1,0 +1,7 @@
+T1	Engineer 14 19	工艺工程师
+T2	Error 28 39	回焊温度过低或时间不足
+T3	Problem 43 50	焊点未完全熔化
+T4	Problem 53 66	影响焊接强度和产品的可靠性
+T5	Solution 77 88	优化了回焊炉的温度曲线
+T6	Solution 139 148	引入了温度监测系统
+T7	Solution 149 163	实时监控回焊过程中的温度变化

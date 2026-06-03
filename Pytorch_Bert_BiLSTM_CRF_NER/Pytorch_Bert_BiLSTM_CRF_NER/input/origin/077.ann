@@ -1,0 +1,10 @@
+T1	Engineer 15 20	质量工程师
+T2	Error 29 35	元件引脚翘起
+T3	Problem 38 44	焊接接触不良
+T4	Problem 47 54	产生虚焊或空焊
+T5	Problem 55 67	影响产品的使用性能和质量
+T6	Solution 78 92	在生产前增加了详细的检测环节
+T7	Solution 93 106	及时发现并剔除存在缺陷的元
+T8	Solution 109 117	对NG品进行修整
+T9	Solution 139 150	与供应商进行了积极沟通
+T10	Solution 151 160	提升了来料质量标准

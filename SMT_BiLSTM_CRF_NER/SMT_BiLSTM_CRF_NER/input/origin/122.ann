@@ -1,0 +1,9 @@
+T1	Engineer 16 21	设备工程师
+T2	Error 24 35	钢网开孔过小或厚度过薄
+T3	Problem 38 44	锡膏印刷不足
+T4	Problem 47 53	影响焊点强度
+T5	Solution 64 76	严格按照标准重新制作钢网
+T6	Solution 78 86	优化激光切割工艺
+T7	Solution 118 130	采用了高精度激光切割技术
+T8	Solution 151 162	加强了对钢网的定期检测
+T9	Solution 163 182	及时发现并修复可能出现的磨损或变形问题

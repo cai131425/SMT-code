@@ -1,0 +1,6 @@
+T1	Engineer 0 5	设备工程师
+T2	Error 8 15	QFP吸嘴晃动
+T3	Problem 18 29	元件贴装偏移，引发短路
+T4	Solution 34 44	检查并更换磨损的吸嘴
+T5	Solution 46 55	优化吸嘴真空吸附力
+T6	Solution 60 67	定期校准贴片机

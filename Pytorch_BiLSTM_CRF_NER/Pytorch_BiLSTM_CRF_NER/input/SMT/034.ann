@@ -1,0 +1,12 @@
+T1	Engineer 0 6	工艺工程师A
+T2	Engineer 33 39	品质工程师B
+T3	Engineer 75 81	工艺工程师A
+T4	Engineer 93 99	品质工程师B
+T5	Engineer 140 146	工艺工程师A
+T6	Object 9 11	焊点
+T7	Object 24 26	锡膏
+T8	Error 47 53	锡膏活性较强
+T9	Solution 103 110	更换较弱的锡膏
+T10	Machine 115 123	焊点润湿检测设备
+T11	Object 127 129	锡膏
+T12	Object 158 160	锡膏

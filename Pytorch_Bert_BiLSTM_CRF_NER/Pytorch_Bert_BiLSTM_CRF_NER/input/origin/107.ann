@@ -1,0 +1,8 @@
+T1	Engineer 14 19	工艺工程师
+T2	Error 28 44	过大的元件在回焊时受气流影响较大
+T3	Problem 47 54	出现移位或翘起
+T4	Problem 55 67	影响焊接质量和产品稳定性
+T5	Solution 78 89	优化了回焊区的温度设置
+T6	Solution 130 137	调整了风速控制
+T7	Solution 138 148	减小气流对元件的影响
+T8	Solution 179 186	增加了固定措施

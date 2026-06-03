@@ -1,0 +1,14 @@
+T1	Engineer 0 7	印刷机操作员A
+T2	Engineer 30 36	品质工程师B
+T3	Engineer 81 88	印刷机操作员A
+T4	Engineer 99 105	品质工程师B
+T5	Engineer 155 162	印刷机操作员A
+T6	Object 10 12	焊盘
+T7	Object 17 19	锡膏
+T8	Object 21 23	钢网
+T9	Error 47 60	钢网孔堵塞漏刷锡膏造成空焊
+T10	Object 70 72	锡膏
+T11	Solution 109 120	清洗钢网并用风枪吹钢网
+T12	Machine 124 130	超声波清洗机
+T13	Object 131 133	钢网
+T14	Machine 142 146	高压风枪

@@ -1,0 +1,5 @@
+T1	Engineer 0 5	工艺工程师
+T2	Error 8 14	厚度检测不准
+T3	Problem 17 32	元件贴装高度异常，影响焊接效果
+T4	Solution 37 56	优化检测系统参数，并定期检修厚度检测器
+T5	Solution 61 69	引入自动校准功能

@@ -1,0 +1,6 @@
+T1	Engineer 16 21	设备工程师
+T2	Error 30 35	丝杆的磨损
+T3	Problem 38 49	设备的运动轨迹发生偏移
+T4	Problem 52 59	影响贴片的精度
+T5	Solution 72 94	定期检查并更换了X轴和Y轴的丝杆以及相关组件
+T6	Solution 112 124	优化了设备的润滑维护流程

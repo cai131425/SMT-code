@@ -1,0 +1,7 @@
+T1	Engineer 15 20	设备工程师
+T2	Error 29 33	夹板松动
+T3	Problem 36 49	PCB在贴片过程中发生偏移
+T4	Problem 52 58	影响焊接质量
+T5	Solution 69 86	重新调整了XYTable轨道的高度
+T6	Solution 106 116	对夹板进行了锁紧固定
+T7	Solution 137 147	定期检查了轨道的状态

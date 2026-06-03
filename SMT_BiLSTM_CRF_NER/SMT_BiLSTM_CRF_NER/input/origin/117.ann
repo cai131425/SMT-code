@@ -1,0 +1,8 @@
+T1	Engineer 14 19	设备工程师
+T2	Error 28 38	贴片机头部滑块的磨损
+T3	Problem 41 48	设备的运动精度
+T4	Problem 51 59	元件贴装出现偏移
+T5	Problem 62 68	影响焊接质量
+T6	Solution 79 88	定期更换了头部滑块
+T7	Solution 108 120	对头部的运动轨迹进行了优
+T8	Solution 139 146	调整了贴装参数
