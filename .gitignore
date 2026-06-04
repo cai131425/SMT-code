@@ -216,6 +216,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+<<<<<<< HEAD
 
 # Local IDE and OS metadata
 .idea/
@@ -264,3 +265,5 @@ train_sample*.txt
 test_sample*.txt
 vocab*.txt
 label*.txt
+=======
+>>>>>>> origin/main
